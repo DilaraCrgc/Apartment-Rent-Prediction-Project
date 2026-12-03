@@ -1,1 +1,1 @@
-# Hotel-Reservation-Cancellation-Project
+# Apartment-Rent-Prediction-Project
